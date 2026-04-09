@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+
+:root {
+  --rw-beige: #F5F5DC;
+  --rw-brown: #D2B48C;
+  --rw-moss: #556B2F;
+  --rw-orange: #CC5500;
+  --rw-dark: #1C1C1C;
+  --rw-light: #FFFFFF;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--rw-beige);
+  color: var(--rw-dark);
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .editorial-heading {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: rgba(245, 245, 220, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rw-brown);
+}
+.navbar-custom .navbar-brand {
+  color: var(--rw-moss);
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+.navbar-custom .nav-link {
+  color: var(--rw-dark);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+.navbar-custom .nav-link:hover, .navbar-custom .nav-link.active {
+  color: var(--rw-orange) !important;
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background-color: var(--rw-moss);
+  color: var(--rw-light);
+  border: none;
+  border-radius: 0;
+  padding: 10px 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+.btn-primary-custom:hover {
+  background-color: var(--rw-dark);
+  color: var(--rw-light);
+  transform: translateY(-2px);
+}
+
+.btn-secondary-custom {
+  background-color: transparent;
+  color: var(--rw-moss);
+  border: 1px solid var(--rw-moss);
+  border-radius: 0;
+  padding: 10px 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+.btn-secondary-custom:hover {
+  background-color: var(--rw-moss);
+  color: var(--rw-light);
+}
+
+.btn-outline-brown {
+  border: 1px solid var(--rw-brown);
+  color: var(--rw-dark);
+  border-radius: 0;
+  transition: all 0.3s;
+}
+
+.btn-outline-brown:hover, .btn-outline-brown.active {
+  background-color: var(--rw-brown);
+  color: white;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 100px 0;
+  /* background image set in html inline for easier visual debugging, or here */
+  background-image: linear-gradient(rgba(245, 245, 220, 0.8), rgba(245, 245, 220, 0.6)), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600&fit=crop');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+.hero-title {
+  font-size: 4rem;
+  color: var(--rw-moss);
+  margin-bottom: 20px;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--rw-dark);
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+/* Cards */
+.rw-card {
+  background-color: var(--rw-light);
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 0;
+  transition: all 0.4s ease;
+  height: 100%;
+}
+.rw-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(85, 107, 47, 0.1);
+}
+.rw-card-img-top {
+  border-radius: 0;
+  height: 350px;
+  object-fit: cover;
+  filter: grayscale(20%);
+  transition: filter 0.4s ease;
+}
+.rw-card:hover .rw-card-img-top {
+  filter: grayscale(0%);
+}
+
+.badge-a { background-color: var(--rw-moss); color: white;}
+.badge-b { background-color: var(--rw-brown); color: white;}
+.badge-c { background-color: var(--rw-orange); color: white;}
+
+/* Footer */
+footer {
+  background-color: var(--rw-dark);
+  color: var(--rw-beige);
+  padding: 40px 0;
+  border-top: 5px solid var(--rw-moss);
+}
+
+/* POS specific */
+.pos-btn {
+  height: 120px;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  font-weight: 600;
+  transition: transform 0.2s;
+  border: none;
+}
+.pos-btn:hover {
+  transform: scale(1.02);
+}
+.pos-btn-a { background-color: var(--rw-moss); }
+.pos-btn-b { background-color: var(--rw-brown); }
+.pos-btn-c { background-color: var(--rw-orange); }
+
+/* QR Code Mock */
+.qr-mock {
+  width: 250px;
+  height: 250px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin: 0 auto;
+}
+
+.wallet-balance {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--rw-moss);
+}
+
+/* Steps Cards */
+.step-card {
+  text-align: center;
+  padding: 2rem;
+  border: 1px solid var(--rw-brown);
+  height: 100%;
+}
+.step-icon {
+  font-size: 2.5rem;
+  color: var(--rw-orange);
+  margin-bottom: 1rem;
+}

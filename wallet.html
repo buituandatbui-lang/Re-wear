@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ví Style Points | Re-Wear</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">RE-WEAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Lookbook</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pre-check.html">Ký Gửi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="wallet.html">Ví Style Points</a></li>
+                </ul>
+                <ul id="auth-nav-items" class="navbar-nav ms-lg-3 border-start-lg ps-lg-3 flex-row gap-2 mt-2 mt-lg-0">
+                    <!-- Auth items injected by auth.js -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="py-5 bg-white border-bottom">
+        <div class="container text-center">
+            <h1 class="editorial-heading display-4 mb-3" style="color: var(--rw-moss);">Ví Style Points</h1>
+            <p class="text-muted fs-5">Mã QR thành viên và Lịch sử giao dịch điểm SP của bạn.</p>
+        </div>
+    </section>
+
+    <!-- Wallet Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- QR Code & Balance -->
+                <div class="col-md-5 text-center">
+                    <div class="card rw-card p-4 h-100 justify-content-center">
+                        <div class="qr-mock d-flex align-items-center justify-content-center mb-4 border border-2 border-secondary border-opacity-25 p-2">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=VHU-2026-REWEAR" alt="QR Code Member" class="img-fluid">
+                        </div>
+                        <h4 class="editorial-heading text-muted">Mã Thành Viên</h4>
+                        <p class="small text-muted mb-4">Quét mã này tại trạm Offline để nhận/trừ điểm</p>
+                        <div class="border-top pt-4">
+                            <h5 class="fw-bold text-uppercase mb-2">Số Dư Hiện Tại</h5>
+                            <div class="wallet-balance" id="currentBalance">150 SP</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transaction History -->
+                <div class="col-md-7">
+                    <div class="card rw-card h-100 p-0 border-0 shadow-sm">
+                        <div class="card-header bg-white py-3">
+                            <h4 class="editorial-heading m-0">Lịch Sử Giao Dịch</h4>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle m-0" id="txTable">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Ngày</th>
+                                            <th>Hoạt động</th>
+                                            <th class="text-end">Biến động</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="txList">
+                                        <!-- Rendered via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center mt-5">
+        <div class="container">
+            <h4 class="editorial-heading mb-3">RE-WEAR</h4>
+            <p class="mb-0 small text-white-50">© 2026 Re-Wear. Nền tảng thời trang tuần hoàn cho sinh viên VHU.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/wallet.js"></script>
+</body>
+</html>

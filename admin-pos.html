@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trạm POS | Re-Wear</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header for POS -->
+    <nav class="navbar bg-white border-bottom py-3">
+        <div class="container-fluid px-4">
+            <span class="navbar-brand mb-0 h1 fw-bold" style="color: var(--rw-moss); font-family: 'Playfair Display', serif; font-size: 1.5rem;">
+                <i class="bi bi-shop me-2"></i>RE-WEAR POS T1
+            </span>
+            <div class="d-flex align-items-center">
+                <span class="me-3 fw-medium">Ca trực: Chiều</span>
+                <button class="btn btn-outline-dark btn-sm rounded-0">Đăng xuất</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content for Tablet -->
+    <div class="container-fluid px-4 mt-4">
+        <div class="row gx-4">
+            <!-- Left Panel: Scanner & Info -->
+            <div class="col-md-5 col-lg-4 mb-4">
+                <div class="card rw-card h-100 p-4 border-0 shadow-sm text-center">
+                    <h5 class="fw-bold mb-4">Quét Mã Sinh Viên</h5>
+                    <div class="bg-light p-5 mb-4 border border-2 border-dashed rounded">
+                        <i class="bi bi-qr-code-scan display-1 text-muted"></i>
+                        <p class="mt-3 mb-0 text-muted">Sẵn sàng chờ quét...</p>
+                    </div>
+                    <div class="text-start border-top pt-3">
+                        <p class="mb-1"><strong>Trạng thái:</strong> <span class="text-success"><i class="bi bi-check-circle-fill"></i> Đã kết nối POS</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel: Actions -->
+            <div class="col-md-7 col-lg-8">
+                <div class="card rw-card p-4 border-0 shadow-sm h-100">
+                    <h4 class="fw-bold mb-4">Thao tác nhanh</h4>
+                    
+                    <div class="row g-3">
+                        <!-- Action Buttons -->
+                        <div class="col-sm-6">
+                            <button class="pos-btn pos-btn-a w-100" onclick="showPosToast('Đã cộng +30 SP (Ký gửi Đồ Hạng A) thành công!')">
+                                <i class="bi bi-plus-circle fs-2 mb-2"></i>
+                                CỘNG 30 SP<br><small class="fw-normal">Đồ Hạng A</small>
+                            </button>
+                        </div>
+                        <div class="col-sm-6">
+                            <button class="pos-btn pos-btn-b w-100" onclick="showPosToast('Đã đối -15 SP (Đổi Đồ Hạng B) thành công!')">
+                                <i class="bi bi-dash-circle fs-2 mb-2"></i>
+                                TRỪ 15 SP<br><small class="fw-normal">Đổi Đồ Hạng B</small>
+                            </button>
+                        </div>
+                        <div class="col-sm-6">
+                            <button class="pos-btn pos-btn-a w-100 bg-secondary" onclick="showPosToast('Đã cộng +5 SP (Ký gửi Đồ Hạng C) thành công!')">
+                                <i class="bi bi-plus-circle fs-2 mb-2"></i>
+                                CỘNG 5 SP<br><small class="fw-normal">Đồ Hạng C</small>
+                            </button>
+                        </div>
+                        <div class="col-sm-6">
+                            <button class="pos-btn pos-btn-c w-100" onclick="showPosToast('Đã cộng +5 SP (Thực hiện Nhiệm vụ TikTok) thành công!')">
+                                <i class="bi bi-gift fs-2 mb-2"></i>
+                                CỘNG 5 SP<br><small class="fw-normal">Nhiệm vụ TikTok</small>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="posToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fs-6 fw-medium" id="posToastMessage">
+                    Giao dịch thành công!
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showPosToast(message) {
+            const toastElement = document.getElementById('posToast');
+            const toastMessage = document.getElementById('posToastMessage');
+            
+            toastMessage.textContent = message;
+            const toast = new bootstrap.Toast(toastElement);
+            toast.show();
+        }
+    </script>
+</body>
+</html>

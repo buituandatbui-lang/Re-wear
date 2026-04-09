@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Áo Blazer Vintage Nâu",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=600&fit=crop",
+    "condition": "Độ mới 90%",
+    "grade": "A",
+    "sp": 30
+  },
+  {
+    "id": 2,
+    "name": "Quần Jeans Eco-Denim",
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&h=600&fit=crop",
+    "condition": "Độ mới 85%",
+    "grade": "B",
+    "sp": 15
+  },
+  {
+    "id": 3,
+    "name": "Áo thun Basic Rêu",
+    "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=500&h=600&fit=crop",
+    "condition": "Độ mới 80%",
+    "grade": "C",
+    "sp": 5
+  },
+  {
+    "id": 4,
+    "name": "Váy linen xoè Be",
+    "image": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=500&h=600&fit=crop",
+    "condition": "Độ mới 95%",
+    "grade": "A",
+    "sp": 30
+  },
+  {
+    "id": 5,
+    "name": "Hoodie Cam Đất Oversize",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&h=600&fit=crop",
+    "condition": "Độ mới 88%",
+    "grade": "B",
+    "sp": 15
+  },
+  {
+    "id": 6,
+    "name": "Thời trang Unisex Sơ mi",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=500&h=600&fit=crop",
+    "condition": "Độ mới 92%",
+    "grade": "A",
+    "sp": 30
+  },
+  {
+    "id": 7,
+    "name": "Áo Sơ Mi Caro",
+    "image": "https://images.unsplash.com/photo-1604644401890-0bd678c83788?w=500&h=600&fit=crop",
+    "condition": "Độ mới 82%",
+    "grade": "C",
+    "sp": 5
+  },
+  {
+    "id": 8,
+    "name": "Quần Tây Cổ Điển",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500&h=600&fit=crop",
+    "condition": "Độ mới 87%",
+    "grade": "B",
+    "sp": 15
+  },
+  {
+    "id": 9,
+    "name": "Túi Tote Y2K",
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500&h=600&fit=crop",
+    "condition": "Độ mới 98%",
+    "grade": "A",
+    "sp": 30
+  },
+  {
+    "id": 10,
+    "name": "Mũ Len Beanies",
+    "image": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=500&h=600&fit=crop",
+    "condition": "Độ mới 80%",
+    "grade": "C",
+    "sp": 5
+  }
+]

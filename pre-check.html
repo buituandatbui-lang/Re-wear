@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ký Gửi Đồ | Re-Wear</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">RE-WEAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Lookbook</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pre-check.html">Ký Gửi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="wallet.html">Ví Style Points</a></li>
+                </ul>
+                <ul id="auth-nav-items" class="navbar-nav ms-lg-3 border-start-lg ps-lg-3 flex-row gap-2 mt-2 mt-lg-0">
+                    <!-- Auth items injected by auth.js -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="py-5 bg-white border-bottom">
+        <div class="container text-center">
+            <h1 class="editorial-heading display-4 mb-3" style="color: var(--rw-moss);">Form Ký Gửi Đồ</h1>
+            <p class="text-muted fs-5">Hãy cho món đồ của bạn một cuộc đời thứ 2 và nhận lại Style Points.</p>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <div class="card rw-card p-4">
+                        <form id="preCheckForm">
+                            <h4 class="editorial-heading mb-4 text-center">Thông tin ký gửi</h4>
+                            
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label fw-bold">Họ và tên</label>
+                                <input type="text" class="form-control rounded-0" id="fullName" placeholder="Nhập họ và tên của bạn" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="studentId" class="form-label fw-bold">Mã số sinh viên (VHU)</label>
+                                <input type="text" class="form-control rounded-0" id="studentId" placeholder="Ví dụ: 201A..." required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="clothesGrade" class="form-label fw-bold">Loại trang phục (Tự đánh giá)</label>
+                                <select class="form-select rounded-0" id="clothesGrade" required>
+                                    <option value="" selected disabled>-- Chọn phân loại --</option>
+                                    <option value="A">Hạng A (Đồ hiệu, độ mới > 95%)</option>
+                                    <option value="B">Hạng B (Đồ local brand/thiết kế, độ mới > 85%)</option>
+                                    <option value="C">Hạng C (Đồ basic, độ mới > 80%)</option>
+                                </select>
+                                <div id="spPreview" class="form-text text-success fw-bold d-none mt-2"></div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="clothesImages" class="form-label fw-bold">Tải ảnh sản phẩm (Tối đa 3 ảnh)</label>
+                                <input class="form-control rounded-0" type="file" id="clothesImages" multiple accept="image/*" required>
+                            </div>
+
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input" id="conditionCheck" required>
+                                <label class="form-check-label text-muted small" for="conditionCheck">Tôi cam kết quần áo đã được giặt sạch và độ mới > 80%</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary-custom w-100 fs-5 pb-2 pt-2">Gửi Yêu Cầu định giá</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center mt-5">
+        <div class="container">
+            <h4 class="editorial-heading mb-3">RE-WEAR</h4>
+            <p class="mb-0 small text-white-50">© 2026 Re-Wear. Nền tảng thời trang tuần hoàn cho sinh viên VHU.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pre-check.js"></script>
+</body>
+</html>
